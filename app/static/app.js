@@ -130,7 +130,6 @@ const get = (m, e) => R.rows.find(r => r.model === m && r.experiment === e);
 $("acc-h").textContent = `Right on ${R.yes_no.correct.toLocaleString("en")} of ${R.deployed.n_test.toLocaleString("en")} test leaves`;
 $("acc-p").textContent = `That is ${pct(R.yes_no.accuracy)} for diseased or healthy, with ${R.yes_no.diseased_missed} of ${R.yes_no.diseased.toLocaleString("en")} diseased leaves missed. Naming the exact condition is harder: it was right on ${pct(R.deployed.accuracy)}, with a macro F1 of ${R.deployed.f1.toFixed(3)}. The charts below are about that harder task.`;
 $("how-model").textContent = R.how;
-$("field-p").textContent = `These scores are for photos taken like the training set: one leaf on the same grey paper, in similar light. White paper or different lighting can already confuse it. On ${R.field.n} photos from real fields, only ${R.field.correct} answers were right, and the app said “Not sure” on ${R.field.not_sure} of them. Treat any answer as a first guess and check with an agriculture officer before you spray.`;
 
 const tip = el("div", { id: "tip", hidden: true }); document.body.append(tip);
 function hover(node, text) {
