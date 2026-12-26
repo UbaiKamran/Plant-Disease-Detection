@@ -1,8 +1,8 @@
 # Plant disease detection from leaf images
 
 Tells whether a tomato or potato leaf is healthy or which of 11 disease classes it has, from one photo.
-It uses classical machine learning only (SVM, Random Forest and KNN on colour and texture features).
-Live Site Link : plant-disease-detection-hazel.vercel.app/
+It uses classical machine learning only (SVM, Random Forest and KNN on colour and texture features).</br>
+## Live Site Link : plant-disease-detection-hazel.vercel.app/
 ## Run the app
 
 Double-click `run_app.bat`. The page opens at http://127.0.0.1:8000. Close the window to stop it.
