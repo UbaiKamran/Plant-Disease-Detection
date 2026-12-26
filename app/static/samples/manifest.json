@@ -1,0 +1,184 @@
+{
+ "Potato___Early_blight": [
+  {
+   "file": "Potato___Early_blight_0.jpg",
+   "source": "Potato___Early_blight/efa2f117-a774-4fcc-8445-142742aa7816___RS_Early.B 7458.JPG"
+  },
+  {
+   "file": "Potato___Early_blight_1.jpg",
+   "source": "Potato___Early_blight/b692a411-91aa-4388-b641-a6c02286840c___RS_Early.B 7784.JPG"
+  },
+  {
+   "file": "Potato___Early_blight_2.jpg",
+   "source": "Potato___Early_blight/c03a3f69-00b7-4aa5-a49f-794416af0598___RS_Early.B 8112.JPG"
+  }
+ ],
+ "Potato___Late_blight": [
+  {
+   "file": "Potato___Late_blight_0.jpg",
+   "source": "Potato___Late_blight/d5a52702-2160-4f20-a1d8-49db59f83f9a___RS_LB 3213.JPG"
+  },
+  {
+   "file": "Potato___Late_blight_1.jpg",
+   "source": "Potato___Late_blight/35c3e2fe-7b97-4137-adc6-aada45306425___RS_LB 4123.JPG"
+  },
+  {
+   "file": "Potato___Late_blight_2.jpg",
+   "source": "Potato___Late_blight/c84a1cfc-5e19-46df-a315-c7fb6a61e60f___RS_LB 4103.JPG"
+  }
+ ],
+ "Potato___healthy": [
+  {
+   "file": "Potato___healthy_0.jpg",
+   "source": "Potato___healthy/e34e563f-7a4a-4b44-bdf2-b6f96cbcd929___RS_HL 5370.JPG"
+  },
+  {
+   "file": "Potato___healthy_1.jpg",
+   "source": "Potato___healthy/ec6e43d3-512d-4908-99f2-c9e2a0be54be___RS_HL 4202.JPG"
+  },
+  {
+   "file": "Potato___healthy_2.jpg",
+   "source": "Potato___healthy/4a08efaa-28cc-4356-8769-4002f4b299ef___RS_HL 1850.JPG"
+  }
+ ],
+ "Tomato_Bacterial_spot": [
+  {
+   "file": "Tomato_Bacterial_spot_0.jpg",
+   "source": "Tomato_Bacterial_spot/24408a22-6358-438e-99a1-729ea90726ad___GCREC_Bact.Sp 3645.JPG"
+  },
+  {
+   "file": "Tomato_Bacterial_spot_1.jpg",
+   "source": "Tomato_Bacterial_spot/d623c605-17f1-43b2-af4a-5428367f752f___GCREC_Bact.Sp 6284.JPG"
+  },
+  {
+   "file": "Tomato_Bacterial_spot_2.jpg",
+   "source": "Tomato_Bacterial_spot/d8d99dae-78a8-46f4-b7ad-600e0685d592___GCREC_Bact.Sp 6136.JPG"
+  }
+ ],
+ "Tomato_Early_blight": [
+  {
+   "file": "Tomato_Early_blight_0.jpg",
+   "source": "Tomato_Early_blight/4a352896-5a0f-4e42-aba1-f06045d5b531___RS_Erly.B 7765.JPG"
+  },
+  {
+   "file": "Tomato_Early_blight_1.jpg",
+   "source": "Tomato_Early_blight/427229e9-359c-49c5-8dfd-b721a3802899___RS_Erly.B 7861.JPG"
+  },
+  {
+   "file": "Tomato_Early_blight_2.jpg",
+   "source": "Tomato_Early_blight/caf4e799-6574-4eb6-81df-edd5d256fd45___RS_Erly.B 7536.JPG"
+  }
+ ],
+ "Tomato_Late_blight": [
+  {
+   "file": "Tomato_Late_blight_0.jpg",
+   "source": "Tomato_Late_blight/41f6fe04-5205-4a08-a2a1-961080b5edef___GHLB2 Leaf 8703.JPG"
+  },
+  {
+   "file": "Tomato_Late_blight_1.jpg",
+   "source": "Tomato_Late_blight/75894286-9ce2-448e-8148-0f7fc3442689___GHLB Leaf 2.2 Day 12.JPG"
+  },
+  {
+   "file": "Tomato_Late_blight_2.jpg",
+   "source": "Tomato_Late_blight/fc4eb42f-062f-4840-80f5-3244866a1e3a___GHLB2 Leaf 125.2.JPG"
+  }
+ ],
+ "Tomato_Leaf_Mold": [
+  {
+   "file": "Tomato_Leaf_Mold_0.jpg",
+   "source": "Tomato_Leaf_Mold/9f8e73b0-a649-44db-b77c-547a8ef7912d___Crnl_L.Mold 9171.JPG"
+  },
+  {
+   "file": "Tomato_Leaf_Mold_1.jpg",
+   "source": "Tomato_Leaf_Mold/937f14d9-4aae-47a3-9f27-b6f13a1ee14b___Crnl_L.Mold 8691.JPG"
+  },
+  {
+   "file": "Tomato_Leaf_Mold_2.jpg",
+   "source": "Tomato_Leaf_Mold/8cd36896-f066-47f4-a965-d5bf0c58f954___Crnl_L.Mold 7042.JPG"
+  }
+ ],
+ "Tomato_Septoria_leaf_spot": [
+  {
+   "file": "Tomato_Septoria_leaf_spot_0.jpg",
+   "source": "Tomato_Septoria_leaf_spot/c57b7d7a-c5dd-4866-9a7f-3ad5e356e992___Matt.S_CG 6593.JPG"
+  },
+  {
+   "file": "Tomato_Septoria_leaf_spot_1.jpg",
+   "source": "Tomato_Septoria_leaf_spot/9fedd168-0c92-4620-8dd1-28c28ba94844___JR_Sept.L.S 2559.JPG"
+  },
+  {
+   "file": "Tomato_Septoria_leaf_spot_2.jpg",
+   "source": "Tomato_Septoria_leaf_spot/b1dfed90-caa1-4fb9-a8ea-627a290403a3___Matt.S_CG 7538.JPG"
+  }
+ ],
+ "Tomato_Spider_mites_Two_spotted_spider_mite": [
+  {
+   "file": "Tomato_Spider_mites_Two_spotted_spider_mite_0.jpg",
+   "source": "Tomato_Spider_mites_Two_spotted_spider_mite/e0e80890-02b8-4cce-80fa-cb60e72b42c7___Com.G_SpM_FL 1659.JPG"
+  },
+  {
+   "file": "Tomato_Spider_mites_Two_spotted_spider_mite_1.jpg",
+   "source": "Tomato_Spider_mites_Two_spotted_spider_mite/3a54bf13-626b-4d55-b445-127cc82a52a6___Com.G_SpM_FL 1243.JPG"
+  },
+  {
+   "file": "Tomato_Spider_mites_Two_spotted_spider_mite_2.jpg",
+   "source": "Tomato_Spider_mites_Two_spotted_spider_mite/7ed044d9-b8c3-4bec-a09d-3c256c0659bf___Com.G_SpM_FL 9491.JPG"
+  }
+ ],
+ "Tomato__Target_Spot": [
+  {
+   "file": "Tomato__Target_Spot_0.jpg",
+   "source": "Tomato__Target_Spot/1078fabc-a383-469b-a3ae-6ab9688224f1___Com.G_TgS_FL 0790.JPG"
+  },
+  {
+   "file": "Tomato__Target_Spot_1.jpg",
+   "source": "Tomato__Target_Spot/99a34b13-338a-4653-b03b-0c5f41cd6dd2___Com.G_TgS_FL 9768.JPG"
+  },
+  {
+   "file": "Tomato__Target_Spot_2.jpg",
+   "source": "Tomato__Target_Spot/1e5f36a1-69fd-4256-be5d-ae451546b94c___Com.G_TgS_FL 8094.JPG"
+  }
+ ],
+ "Tomato__Tomato_YellowLeaf__Curl_Virus": [
+  {
+   "file": "Tomato__Tomato_YellowLeaf__Curl_Virus_0.jpg",
+   "source": "Tomato__Tomato_YellowLeaf__Curl_Virus/16395848-34c6-4c92-9119-088b5e815e12___YLCV_NREC 2471.JPG"
+  },
+  {
+   "file": "Tomato__Tomato_YellowLeaf__Curl_Virus_1.jpg",
+   "source": "Tomato__Tomato_YellowLeaf__Curl_Virus/91ae9b3b-4b62-4128-a2bc-8f1ebf24b6fe___UF.GRC_YLCV_Lab 01500.JPG"
+  },
+  {
+   "file": "Tomato__Tomato_YellowLeaf__Curl_Virus_2.jpg",
+   "source": "Tomato__Tomato_YellowLeaf__Curl_Virus/4c69b9bb-96c9-492f-a7e4-8197c580d43d___UF.GRC_YLCV_Lab 01686.JPG"
+  }
+ ],
+ "Tomato__Tomato_mosaic_virus": [
+  {
+   "file": "Tomato__Tomato_mosaic_virus_0.jpg",
+   "source": "Tomato__Tomato_mosaic_virus/f12723c6-e944-4473-9cb1-19ba52417fe7___PSU_CG 2362.JPG"
+  },
+  {
+   "file": "Tomato__Tomato_mosaic_virus_1.jpg",
+   "source": "Tomato__Tomato_mosaic_virus/a72414b0-f520-4044-abeb-cd09c28b4a9f___PSU_CG 2267.JPG"
+  },
+  {
+   "file": "Tomato__Tomato_mosaic_virus_2.jpg",
+   "source": "Tomato__Tomato_mosaic_virus/cd8dc897-42ed-494e-8079-53d625d925e0___PSU_CG 2311.JPG"
+  }
+ ],
+ "Tomato_healthy": [
+  {
+   "file": "Tomato_healthy_0.jpg",
+   "source": "Tomato_healthy/579cec1c-8304-4b8c-84bb-be54a7e8c93f___GH_HL Leaf 367.JPG"
+  },
+  {
+   "file": "Tomato_healthy_1.jpg",
+   "source": "Tomato_healthy/729ddd12-6c56-4f8d-bf95-ce3a066c9f29___GH_HL Leaf 188.JPG"
+  },
+  {
+   "file": "Tomato_healthy_2.jpg",
+   "source": "Tomato_healthy/4022afd0-756b-4f07-9a8a-3cdf425d0cc5___RS_HL 0134.JPG"
+  }
+ ]
+}

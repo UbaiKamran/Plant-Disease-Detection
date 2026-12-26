@@ -1,0 +1,33 @@
+{
+  "accuracy": 0.9848609964216901,
+  "precision": 0.9833605653668412,
+  "recall": 0.9794772377713923,
+  "f1": 0.9812841796669447,
+  "n_test": 3633,
+  "correct": 3578,
+  "config": {
+    "pca": 400,
+    "C": 10,
+    "g": 1,
+    "cv_acc": 0.9867171463047878,
+    "cv_f1": 0.984219311597588,
+    "cv_f1_std": 0.000765259583819065
+  },
+  "yes_no": {
+    "accuracy": 0.9986237269474264,
+    "correct": 3628,
+    "diseased": 3285,
+    "diseased_missed": 2,
+    "healthy": 348,
+    "healthy_called_diseased": 3
+  },
+  "no_near_duplicates": {
+    "n_test": 3627,
+    "accuracy": 0.984835952577888,
+    "precision": 0.9833359603377134,
+    "recall": 0.9794586596436207,
+    "f1": 0.98126256408085
+  },
+  "mean_confidence": 0.9733892938061361,
+  "unfamiliar_rate_on_test": 0.007431874483897605
+}

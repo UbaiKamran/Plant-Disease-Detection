@@ -1,0 +1,65 @@
+[
+  {
+    "model": "svm",
+    "experiment": "combined",
+    "n_test": 3633,
+    "accuracy": 0.9845857418111753,
+    "precision": 0.9828421873276377,
+    "recall": 0.9792034901666837,
+    "f1": 0.9809003571077881,
+    "recall_Potato___healthy": 0.9333333333333333,
+    "recall_Tomato__Tomato_mosaic_virus": 0.9733333333333334
+  },
+  {
+    "model": "svm",
+    "experiment": "combined_no_near_duplicates",
+    "n_test": 3627,
+    "accuracy": 0.9845602426247587,
+    "precision": 0.9828175822985099,
+    "recall": 0.9791849120389122,
+    "f1": 0.9808787415216934
+  },
+  {
+    "model": "svm",
+    "experiment": "color",
+    "n_test": 3633,
+    "accuracy": 0.9810074318744839,
+    "precision": 0.9785069549819645,
+    "recall": 0.9720146467925185,
+    "f1": 0.9749581001644589,
+    "recall_Potato___healthy": 0.8666666666666667,
+    "recall_Tomato__Tomato_mosaic_virus": 0.9733333333333334
+  },
+  {
+    "model": "svm",
+    "experiment": "texture",
+    "n_test": 3633,
+    "accuracy": 0.970823011285439,
+    "precision": 0.9666233484739355,
+    "recall": 0.9649035812640488,
+    "f1": 0.9656832125743887,
+    "recall_Potato___healthy": 0.9,
+    "recall_Tomato__Tomato_mosaic_virus": 1.0
+  },
+  {
+    "model": "svm",
+    "experiment": "combined_smote",
+    "n_test": 3633,
+    "accuracy": 0.9845857418111753,
+    "precision": 0.9827576689157452,
+    "recall": 0.9793584844261557,
+    "f1": 0.9809418469135527,
+    "recall_Potato___healthy": 0.9333333333333333,
+    "recall_Tomato__Tomato_mosaic_virus": 0.9733333333333334
+  },
+  {
+    "model": "svm",
+    "experiment": "tomato_only",
+    "n_test": 3203,
+    "accuracy": 0.987199500468311,
+    "precision": 0.9866381864001488,
+    "recall": 0.9860260308568511,
+    "f1": 0.9862557806821041,
+    "recall_Tomato__Tomato_mosaic_virus": 0.9866666666666667
+  }
+]

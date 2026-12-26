@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+desktop.ini
+.vercel/
+
+# Too large for GitHub (100 MB limit). See "Data" in README.md.
+data/tomato_potato.zip
+data/features.npz

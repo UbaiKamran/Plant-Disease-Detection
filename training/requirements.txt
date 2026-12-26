@@ -1,0 +1,4 @@
+-r ../requirements.txt
+pandas==2.3.3
+imbalanced-learn==0.14.2
+matplotlib==3.10.9
